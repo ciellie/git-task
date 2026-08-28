@@ -1,0 +1,133 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+.container {
+    width: 80%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+/* Sticky Note */
+
+.note {
+    background-color: #fff3a6;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+
+    box-shadow: 0 2px 5px
+        rgba(0, 0, 0, 0.15);
+}
+
+.note h2 {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.note p {
+    line-height: 1.5;
+}
+
+.date {
+    color: #666;
+    font-size: 13px;
+}
+
+/* Buttons */
+
+.button {
+    display: inline-block;
+
+    padding: 8px 14px;
+    margin: 5px 5px 5px 0;
+
+    background-color: #333;
+    color: white;
+
+    text-decoration: none;
+
+    border: none;
+    border-radius: 4px;
+
+    cursor: pointer;
+}
+
+.button:hover {
+    background-color: #555;
+}
+
+.delete {
+    background-color: #b3261e;
+}
+
+.delete:hover {
+    background-color: #8f1e18;
+}
+
+/* Forms */
+
+form {
+    background-color: white;
+
+    padding: 25px;
+
+    border-radius: 8px;
+
+    box-shadow: 0 2px 5px
+        rgba(0, 0, 0, 0.1);
+}
+
+input,
+textarea {
+    width: 100%;
+
+    padding: 10px;
+
+    margin-top: 5px;
+    margin-bottom: 15px;
+
+    box-sizing: border-box;
+
+    border: 1px solid #ccc;
+    border-radius: 4px;
+
+    font-size: 16px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #555;
+}
+
+label {
+    font-weight: bold;
+}
+
+/* Horizontal line */
+
+hr {
+    margin: 20px 0;
+
+    border: none;
+    border-top: 1px solid #ccc;
+}

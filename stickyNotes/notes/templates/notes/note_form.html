@@ -1,0 +1,32 @@
+{% extends "notes/base.html" %}
+
+{% block content %}
+
+{% if note %}
+
+    <h2>Update Note</h2>
+
+{% else %}
+
+    <h2>Create Note</h2>
+
+{% endif %}
+
+
+<form method="POST">
+
+    {% csrf_token %}
+
+    {{ form.as_p }}
+
+    <button type="submit" class="button">
+        Save
+    </button>
+
+    <a href="{% url 'note_list' %}" class="button">
+        Cancel
+    </a>
+
+</form>
+
+{% endblock %}

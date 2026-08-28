@@ -1,0 +1,43 @@
+{% extends "notes/base.html" %}
+
+{% block content %}
+
+<a href="{% url 'note_create' %}" class="button">
+    + Create Note
+</a>
+
+<hr>
+
+{% for note in notes %}
+
+    <div class="note">
+
+        <h2>{{ note.title }}</h2>
+
+        <p>
+            {{ note.content }}
+        </p>
+
+        <p class="date">
+            Created: {{ note.date }}
+        </p>
+
+        <a href="{% url 'note_update' note.id %}"
+           class="button">
+            Edit
+        </a>
+
+        <a href="{% url 'note_delete' note.id %}"
+           class="button delete">
+            Delete
+        </a>
+
+    </div>
+
+{% empty %}
+
+    <p>No notes have been created yet.</p>
+
+{% endfor %}
+
+{% endblock %}
